@@ -9,10 +9,17 @@
 .sidebar{
     background-color: rgb(73, 165, 165);
     grid-row: 1 / 5;
+    display: grid;
+    grid-template-rows: 100px repeat(3,1fr);
+    font-size: 24px;
+    color: white;
+    justify-content: center;
+    align-items: center;
 }
 
+
 .header{
-    background-color: rgb(231, 231, 135);
+    background-color: rgb(135, 201, 231);
 }
 
 .main-content{
