@@ -1,0 +1,21 @@
+.dashboard{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: repeat(4, 1fr);
+    box-sizing: border-box;
+}
+
+.sidebar{
+    background-color: rgb(73, 165, 165);
+    grid-row: 1 / 5;
+}
+
+.header{
+    background-color: rgb(231, 231, 135);
+}
+
+.main-content{
+    background-color: rgb(98, 98, 190);
+    grid-row: 2 / 5;
+}
