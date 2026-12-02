@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'Roboto Bk';
+    src: url('Roboto-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Singa Slab OL DEMO';
+    src: url('SingaSlabOLDEMO.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+

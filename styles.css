@@ -1,3 +1,24 @@
+@font-face {
+    font-family: 'Roboto Bk';
+    src: url('/fonts/Roboto-Black.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Singa Slab OL DEMO';
+    src: url('/fonts/SingaSlabOLDEMO.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+body{
+    font-family: "Roboto Bk";
+}
+
+
 .dashboard{
     height: 100vh;
     display: grid;
@@ -25,4 +46,13 @@
 .main-content{
     background-color: rgb(98, 98, 190);
     grid-row: 2 / 5;
+}
+
+.sidebar ul{
+    display: grid;
+    list-style-type: none;
+    justify-items: start;
+    padding: 20px;
+    gap: 10px;
+    
 }
