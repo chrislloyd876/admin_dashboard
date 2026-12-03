@@ -14,7 +14,7 @@
     font-display: swap;
 }
 
-body{
+*{
     font-family: "Roboto Bk";
 }
 
@@ -24,6 +24,7 @@ body{
     display: grid;
     grid-template-columns: 1fr 5fr;
     grid-template-rows: repeat(4, 1fr);
+    gap: 12px;
     box-sizing: border-box;
 }
 
@@ -101,4 +102,30 @@ label{
 
 a{
     margin: auto;
+}
+
+button{
+    width: 40%;
+    height: 2rem;
+    border-radius: 12px;
+    border: none;
+}
+
+.header-bottom{
+    display: grid;
+    grid-template-columns: 150px 2fr repeat(2,1fr);
+    align-content: center;
+    align-items: center;
+    justify-items: end;
+}
+
+.header-bottom h2{
+    justify-self: start;
+}
+.new-button{
+    margin: 0;
+}
+
+.upload{
+    justify-self: center;
 }
