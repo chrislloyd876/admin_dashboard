@@ -41,6 +41,8 @@ body{
 
 .header{
     background-color: rgb(135, 201, 231);
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
 }
 
 .main-content{
@@ -54,5 +56,49 @@ body{
     justify-items: start;
     padding: 20px;
     gap: 10px;
-    
+}
+
+.header-top{
+    display: grid;
+    grid-template-columns: 7fr repeat(3,1fr);
+    align-items: center;
+}
+
+input{
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: none;
+    border:none;
+    background-color: antiquewhite;
+}
+
+img{
+    width: 50px;
+    height: 50px;
+    position: relative;
+}
+
+.header-top img{
+    position: relative;
+    left: 50px;
+}
+
+label{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.notification {
+  background-color: #555;
+  color: white;
+  text-decoration: none;
+  padding: 15px 26px;
+  position: relative;
+  display: inline-block;
+  border-radius: 2px;
+}
+
+a{
+    margin: auto;
 }
